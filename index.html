@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susan Schleppegrell — Wix Website Design (Revised)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sage': {
+                            50: '#f6f7f4', 100: '#e8ebe3', 200: '#d5dacb', 300: '#b8c2a8',
+                            400: '#96a580', 500: '#7a8a62', 600: '#5f6e4b', 700: '#4a563b',
+                            800: '#3d4632', 900: '#343c2c',
+                        },
+                        'clay': {
+                            50: '#fdf8f6', 100: '#f9ebe5', 200: '#f2d5c8', 300: '#e8b8a3',
+                            400: '#d99578', 500: '#c97a56', 600: '#b5633f', 700: '#964f33',
+                            800: '#7d442e', 900: '#663c29',
+                        },
+                        'cream': '#faf9f6', 'ink': '#2c2926',
+                    },
+                    fontFamily: {
+                        'serif': ['Cormorant Garamond', 'Georgia', 'serif'],
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+        .mockup-frame { box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15); border: 1px solid #e5e7eb; }
+        .page-divider { border-top: 3px dashed #d1d5db; margin: 3rem 0; }
+    </style>
+<base target="_blank">
+</head>
+<body class="bg-gray-100">
+
+<!-- HEADER -->
+<div class="bg-ink text-white py-8 px-6">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="font-serif text-4xl font-semibold">Susan Schleppegrell — Wix Website Design</h1>
+        <p class="mt-2 text-gray-300">Draft</p>
+        <div class="mt-4 flex gap-4 text-sm flex-wrap">
+            <span class="bg-sage-700 px-3 py-1 rounded">Platform: Wix</span>
+            <span class="bg-gray-700 px-3 py-1 rounded">Name: Susan Schleppegrell</span>
+        </div>
+    </div>
+</div>
+
+<div class="max-w-6xl mx-auto py-12 px-6 space-y-16">
+
+<!-- ============================================ -->
+<!-- STYLE GUIDE -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-8 border-b-2 border-sage-200 pb-2">1. Design System</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold text-lg mb-4 text-ink">Color Palette</h3>
+            <div class="space-y-3">
+                <div class="flex items-center gap-3"><div class="w-12 h-12 rounded bg-cream border"></div><div><span class="font-medium">Cream</span> <span class="text-gray-500 text-sm">#faf9f6 — Backgrounds</span></div></div>
+                <div class="flex items-center gap-3"><div class="w-12 h-12 rounded bg-sage-600"></div><div><span class="font-medium">Sage</span> <span class="text-gray-500 text-sm">#5f6e4b — Primary accent</span></div></div>
+                <div class="flex items-center gap-3"><div class="w-12 h-12 rounded bg-clay-600"></div><div><span class="font-medium">Clay</span> <span class="text-gray-500 text-sm">#b5633f — CTAs, warmth</span></div></div>
+                <div class="flex items-center gap-3"><div class="w-12 h-12 rounded bg-ink"></div><div><span class="font-medium">Ink</span> <span class="text-gray-500 text-sm">#2c2926 — Text, headers</span></div></div>
+            </div>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold text-lg mb-4 text-ink">Typography</h3>
+            <div class="space-y-4">
+                <div><p class="font-serif text-3xl text-ink">Cormorant Garamond</p><p class="text-sm text-gray-500">Headlines, quotes (Wix: "Cormorant Garamond" or "Playfair Display")</p></div>
+                <div><p class="font-sans text-lg text-ink">Inter</p><p class="text-sm text-gray-500">Body, nav, buttons (Wix: "Inter" or "Arial")</p></div>
+                <div class="pt-2 border-t text-sm space-y-1">
+                    <p><span class="font-semibold">H1:</span> 48px serif, weight 600</p>
+                    <p><span class="font-semibold">H2:</span> 36px serif, weight 600</p>
+                    <p><span class="font-semibold">Body:</span> 16px sans, weight 400, line-height 1.7</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="mt-8 bg-white p-6 rounded-lg shadow-sm">
+        <h3 class="font-semibold text-lg mb-4 text-ink">Components</h3>
+        <div class="flex flex-wrap gap-4 items-center">
+            <button class="bg-clay-600 text-white px-6 py-3 rounded font-medium">Primary CTA</button>
+            <button class="border-2 border-sage-600 text-sage-700 px-6 py-3 rounded font-medium">Secondary</button>
+            <button class="text-sage-700 font-medium underline underline-offset-4">Text Link →</button>
+            <span class="bg-sage-100 text-sage-800 px-3 py-1 rounded-full text-sm">Tag</span>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- PAGE 1A: HOME — WITH POPUP -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">2a. Home Page — WITH Newsletter Popup</h2>
+    <p class="text-gray-500 mb-6">Popup modal overlays the page. Triggered by scroll or time delay (Wix Lightbox). User must close or subscribe to continue.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden relative">
+
+        <!-- NEWSLETTER POPUP (VISIBLE) -->
+        <div class="absolute inset-0 z-50 flex items-center justify-center bg-black/40 p-4">
+            <div class="relative w-full max-w-md rounded-xl bg-white p-8 shadow-2xl">
+                <button class="absolute right-4 top-4 text-gray-400 hover:text-gray-600 text-xl">✕</button>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-sage-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-6 h-6 text-sage-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="font-serif text-2xl text-ink">Join the Community</h3>
+                    <p class="mt-2 text-sm text-ink/60">Get Susan's monthly newsletter with essays on growth, seasons of change, and recovery.</p>
+                    <div class="mt-4 flex gap-2">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 border border-sage-200 rounded focus:outline-none focus:border-sage-400 text-sm">
+                        <button class="bg-clay-600 text-white px-4 py-2 rounded font-medium text-sm hover:bg-clay-700">Subscribe</button>
+                    </div>
+                    <p class="mt-3 text-xs text-ink/40">No spam. Unsubscribe anytime.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TOP MENU RIBBON + CORNER SIDEBAR MENU -->
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 sticky top-0 z-40">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#" class="hover:text-clay-600">About Susan</a>
+                    <a href="#" class="hover:text-clay-600">Schedule of Events</a>
+                    <a href="#" class="hover:text-clay-600">Resources</a>
+                    <a href="#" class="hover:text-clay-600">Speaker/Appearances</a>
+                    <a href="#" class="hover:text-clay-600">Press/Articles</a>
+                    <a href="#" class="hover:text-clay-600">Contact</a>
+                </div>
+                <button class="lg:hidden w-10 h-10 flex items-center justify-center border border-sage-200 rounded hover:bg-sage-50">
+                    <svg class="w-5 h-5 text-ink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section class="py-20 px-6">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-4">Author · Speaker · Advocate</p>
+                    <h1 class="font-serif text-5xl md:text-6xl text-ink leading-tight">Finding growth<br>after betrayal.</h1>
+                    <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-md">Susan Schleppegrell helps individuals and organizations understand the cycle of betrayal and recovery—and how to grow through it.</p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <button class="bg-clay-600 text-white px-8 py-4 rounded font-medium hover:bg-clay-700 transition">Book Susan to Speak</button>
+                        <button class="border-2 border-sage-600 text-sage-700 px-8 py-4 rounded font-medium hover:bg-sage-50 transition">Read the Book</button>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 relative">
+                    <div class="aspect-[4/5] w-full max-w-md mx-auto bg-sage-100 rounded-lg overflow-hidden relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-sage-400">
+                            <div class="text-center">
+                                <div class="w-20 h-20 rounded-full bg-white/80 flex items-center justify-center mx-auto mb-3 shadow-lg cursor-pointer hover:scale-105 transition">
+                                    <svg class="w-8 h-8 ml-1 text-sage-600" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 5.84a.75.75 0 00-1.06 1.06l4.78 4.78-4.78 4.78a.75.75 0 101.06 1.06l5.25-5.25a.75.75 0 000-1.06L6.3 5.84z"/></svg>
+                                </div>
+                                <p class="text-sm font-medium text-sage-700">Watch Susan Speak</p>
+                                <p class="text-xs mt-1 text-sage-500">Short intro video</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-clay-100 rounded-full -z-10"></div>
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-sage-100 rounded-full -z-10"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTE BAND -->
+        <section class="bg-sage-50 py-16 px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <svg class="w-10 h-10 text-sage-300 mx-auto mb-6" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                <blockquote class="font-serif text-3xl md:text-4xl text-ink italic leading-snug">"Betrayal is not the end of the story. It is the soil from which something new can grow."</blockquote>
+                <p class="mt-6 text-ink/60 font-medium">— Susan Schleppegrell</p>
+            </div>
+        </section>
+
+        <!-- ABOUT SUSAN (Brief intro on Home) -->
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">About Susan</p>
+                <h2 class="font-serif text-4xl text-ink">A Framework for Recovery</h2>
+                <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-2xl mx-auto">Susan Schleppegrell brings together personal experience, research, and a deep belief in the resilience of the human spirit. Her work centers on one truth: betrayal can be a beginning, not just an ending. <a href="#" class="text-clay-600 underline underline-offset-4">Read her full story →</a></p>
+            </div>
+        </section>
+
+        <!-- THE BOOK (Front + Back + Trailer) -->
+        <section class="bg-cream py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">The Book</p>
+                    <h2 class="font-serif text-4xl text-ink">[Book Title]</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 items-center mb-12">
+                    <div class="flex justify-center">
+                        <div class="w-56 aspect-[2/3] bg-clay-100 rounded-lg shadow-xl flex items-center justify-center">
+                            <span class="font-serif text-xl text-clay-400 text-center px-4">[Front Cover]</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center">
+                        <div class="w-56 aspect-[2/3] bg-sage-100 rounded-lg shadow-lg flex items-center justify-center">
+                            <span class="font-serif text-xl text-sage-400 text-center px-4">[Back Cover]<br><span class="text-sm">Description & endorsements</span></span>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="aspect-video bg-ink rounded-lg flex items-center justify-center">
+                            <div class="text-center text-white/60">
+                                <div class="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-2">
+                                    <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 5.84a.75.75 0 00-1.06 1.06l4.78 4.78-4.78 4.78a.75.75 0 101.06 1.06l5.25-5.25a.75.75 0 000-1.06L6.3 5.84z"/></svg>
+                                </div>
+                                <p class="text-sm">Book Trailer</p>
+                            </div>
+                        </div>
+                        <div class="bg-white border border-sage-100 rounded-lg p-5">
+                            <p class="font-medium text-ink text-sm mb-2">Get your free preview</p>
+                            <p class="text-xs text-ink/50 mb-3">First chapter + recovery worksheet</p>
+                            <div class="flex gap-2">
+                                <input type="email" placeholder="Email" class="flex-1 px-3 py-2 border border-sage-200 rounded text-sm">
+                                <button class="bg-clay-600 text-white px-4 py-2 rounded text-sm font-medium">Send</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews on Home -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-5 rounded-lg border border-sage-100 text-center">
+                        <div class="flex justify-center gap-1 text-clay-400 text-sm mb-2">★★★★★</div>
+                        <p class="text-sm text-ink/70 italic">"[Review quote]"</p>
+                        <p class="mt-2 text-xs font-medium text-ink">— [Name]</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg border border-sage-100 text-center">
+                        <div class="flex justify-center gap-1 text-clay-400 text-sm mb-2">★★★★★</div>
+                        <p class="text-sm text-ink/70 italic">"[Review quote]"</p>
+                        <p class="mt-2 text-xs font-medium text-ink">— [Name]</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg border border-sage-100 text-center">
+                        <div class="flex justify-center gap-1 text-clay-400 text-sm mb-2">★★★★★</div>
+                        <p class="text-sm text-ink/70 italic">"[Review quote]"</p>
+                        <p class="mt-2 text-xs font-medium text-ink">— [Name]</p>
+                    </div>
+                </div>
+                <div class="mt-6 text-center">
+                    <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Read all reviews →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CYCLE OF BETRAYAL & RECOVERY -->
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">The Framework</p>
+                <h2 class="font-serif text-4xl text-ink">The Cycle of Betrayal & Recovery</h2>
+                <p class="mt-4 text-ink/60 max-w-2xl mx-auto">Like the seasons in a garden, recovery follows a natural cycle. Susan's framework helps you understand where you are—and what comes next.</p>
+                <div class="mt-12 relative inline-block">
+                    <div class="w-80 h-80 md:w-96 md:h-96 rounded-full border-4 border-sage-200 bg-white flex items-center justify-center relative">
+                        <div class="absolute inset-4 rounded-full border-2 border-dashed border-sage-100"></div>
+                        <div class="text-center z-10">
+                            <div class="font-serif text-2xl text-ink">The Cycle</div>
+                            <p class="text-sm text-ink/50 mt-1">Interactive diagram</p>
+                        </div>
+                        <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-sage-100 px-3 py-1 rounded-full text-xs font-medium text-sage-800">Winter · Shock</div>
+                        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-clay-100 px-3 py-1 rounded-full text-xs font-medium text-clay-800">Summer · Growth</div>
+                        <div class="absolute left-4 top-1/2 -translate-y-1/2 bg-sage-100 px-3 py-1 rounded-full text-xs font-medium text-sage-800">Spring · Awakening</div>
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 bg-clay-100 px-3 py-1 rounded-full text-xs font-medium text-clay-800">Fall · Harvest</div>
+                    </div>
+                </div>
+                <div class="mt-8">
+                    <a href="#" class="inline-block border-2 border-sage-600 text-sage-700 px-6 py-3 rounded font-medium hover:bg-sage-50 transition">Explore the Cycle →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPEAKING PREVIEW -->
+        <section class="bg-sage-50 py-20 px-6">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Speaking</p>
+                    <h2 class="font-serif text-4xl text-ink">Bring Susan to Your Organization</h2>
+                    <p class="mt-4 text-ink/70 leading-relaxed">Susan speaks on betrayal recovery, resilience, and the psychology of trust. Her talks blend research, story, and practical tools audiences can use immediately.</p>
+                    <ul class="mt-6 space-y-3">
+                        <li class="flex items-start gap-3"><span class="text-clay-500 mt-1">✦</span><span class="text-ink/70">Keynotes & Conference Sessions</span></li>
+                        <li class="flex items-start gap-3"><span class="text-clay-500 mt-1">✦</span><span class="text-ink/70">Workshops & Retreats</span></li>
+                        <li class="flex items-start gap-3"><span class="text-clay-500 mt-1">✦</span><span class="text-ink/70">Podcast & Media Interviews</span></li>
+                    </ul>
+                    <button class="mt-8 bg-clay-600 text-white px-8 py-4 rounded font-medium hover:bg-clay-700 transition">Inquire About Speaking</button>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="aspect-square bg-sage-200 rounded-lg"></div>
+                    <div class="aspect-square bg-clay-200 rounded-lg mt-8"></div>
+                    <div class="aspect-square bg-clay-200 rounded-lg -mt-8"></div>
+                    <div class="aspect-square bg-sage-200 rounded-lg"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER BAND -->
+        <section class="py-16 px-6">
+            <div class="max-w-xl mx-auto text-center">
+                <h3 class="font-serif text-3xl text-ink">Stay Connected</h3>
+                <p class="mt-3 text-ink/60">Monthly essays on growth, seasons of change, and living forward.</p>
+                <div class="mt-6 flex gap-2 max-w-md mx-auto">
+                    <input type="email" placeholder="Your email address" class="flex-1 px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400">
+                    <button class="bg-sage-700 text-white px-6 py-3 rounded font-medium hover:bg-sage-800">Subscribe</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-ink text-white/80 py-12 px-6">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
+                <div>
+                    <span class="font-serif text-2xl text-white">Susan Schleppegrell</span>
+                    <p class="mt-2 text-sm text-white/50">Helping people grow through betrayal and into recovery.</p>
+                </div>
+                <div>
+                    <p class="font-medium text-white mb-3">Explore</p>
+                    <div class="space-y-2 text-sm">
+                        <p>About Susan</p><p>The Book</p><p>Speaking</p><p>Resources</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="font-medium text-white mb-3">Resources</p>
+                    <div class="space-y-2 text-sm">
+                        <p>Free Preview</p><p>Recovery Worksheet</p><p>Press Kit</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="font-medium text-white mb-3">Connect</p>
+                    <div class="flex gap-3">
+                        <div class="w-8 h-8 bg-white/10 rounded-full"></div>
+                        <div class="w-8 h-8 bg-white/10 rounded-full"></div>
+                        <div class="w-8 h-8 bg-white/10 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-6xl mx-auto mt-8 pt-8 border-t border-white/10 text-center text-xs text-white/40">
+                © 2026 Susan Schleppegrell. All rights reserved.
+            </div>
+        </footer>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 1B: HOME — WITHOUT POPUP -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">2b. Home Page — WITHOUT Popup (Clean View)</h2>
+    <p class="text-gray-500 mb-6">Same page content, no modal overlay. This is what first-time visitors see before any popup trigger. The newsletter signup still appears in the footer band and in the sidebar menu.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+
+        <!-- NO POPUP HERE — clean page -->
+
+        <!-- TOP MENU RIBBON + CORNER SIDEBAR MENU -->
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 sticky top-0 z-40">
+            <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#" class="hover:text-clay-600">About Susan</a>
+                    <a href="#" class="hover:text-clay-600">Schedule of Events</a>
+                    <a href="#" class="hover:text-clay-600">Resources</a>
+                    <a href="#" class="hover:text-clay-600">Speaker/Appearances</a>
+                    <a href="#" class="hover:text-clay-600">Press/Articles</a>
+                    <a href="#" class="hover:text-clay-600">Contact</a>
+                </div>
+                <button class="lg:hidden w-10 h-10 flex items-center justify-center border border-sage-200 rounded hover:bg-sage-50">
+                    <svg class="w-5 h-5 text-ink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section class="py-20 px-6">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-4">Author · Speaker · Advocate</p>
+                    <h1 class="font-serif text-5xl md:text-6xl text-ink leading-tight">Finding growth<br>after betrayal.</h1>
+                    <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-md">Susan Schleppegrell helps individuals and organizations understand the cycle of betrayal and recovery—and how to grow through it.</p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <button class="bg-clay-600 text-white px-8 py-4 rounded font-medium hover:bg-clay-700 transition">Book Susan to Speak</button>
+                        <button class="border-2 border-sage-600 text-sage-700 px-8 py-4 rounded font-medium hover:bg-sage-50 transition">Read the Book</button>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2 relative">
+                    <div class="aspect-[4/5] w-full max-w-md mx-auto bg-sage-100 rounded-lg overflow-hidden relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-sage-400">
+                            <div class="text-center">
+                                <div class="w-20 h-20 rounded-full bg-white/80 flex items-center justify-center mx-auto mb-3 shadow-lg cursor-pointer hover:scale-105 transition">
+                                    <svg class="w-8 h-8 ml-1 text-sage-600" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 5.84a.75.75 0 00-1.06 1.06l4.78 4.78-4.78 4.78a.75.75 0 101.06 1.06l5.25-5.25a.75.75 0 000-1.06L6.3 5.84z"/></svg>
+                                </div>
+                                <p class="text-sm font-medium text-sage-700">Watch Susan Speak</p>
+                                <p class="text-xs mt-1 text-sage-500">Short intro video</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-clay-100 rounded-full -z-10"></div>
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-sage-100 rounded-full -z-10"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTE BAND -->
+        <section class="bg-sage-50 py-16 px-6">
+            <div class="max-w-3xl mx-auto text-center">
+                <svg class="w-10 h-10 text-sage-300 mx-auto mb-6" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                <blockquote class="font-serif text-3xl md:text-4xl text-ink italic leading-snug">"Betrayal is not the end of the story. It is the soil from which something new can grow."</blockquote>
+                <p class="mt-6 text-ink/60 font-medium">— Susan Schleppegrell</p>
+            </div>
+        </section>
+
+        <!-- ABOUT SUSAN (Brief intro on Home) -->
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">About Susan</p>
+                <h2 class="font-serif text-4xl text-ink">A Framework for Recovery</h2>
+                <p class="mt-6 text-lg text-ink/70 leading-relaxed max-w-2xl mx-auto">Susan Schleppegrell brings together personal experience, research, and a deep belief in the resilience of the human spirit. Her work centers on one truth: betrayal can be a beginning, not just an ending. <a href="#" class="text-clay-600 underline underline-offset-4">Read her full story →</a></p>
+            </div>
+        </section>
+
+        <!-- THE BOOK (Front + Back + Trailer) -->
+        <section class="bg-cream py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">The Book</p>
+                    <h2 class="font-serif text-4xl text-ink">[Book Title]</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 items-center mb-12">
+                    <div class="flex justify-center">
+                        <div class="w-56 aspect-[2/3] bg-clay-100 rounded-lg shadow-xl flex items-center justify-center">
+                            <span class="font-serif text-xl text-clay-400 text-center px-4">[Front Cover]</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center">
+                        <div class="w-56 aspect-[2/3] bg-sage-100 rounded-lg shadow-lg flex items-center justify-center">
+                            <span class="font-serif text-xl text-sage-400 text-center px-4">[Back Cover]<br><span class="text-sm">Description & endorsements</span></span>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="aspect-video bg-ink rounded-lg flex items-center justify-center">
+                            <div class="text-center text-white/60">
+                                <div class="w-14 h-14 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-2">
+                                    <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 5.84a.75.75 0 00-1.06 1.06l4.78 4.78-4.78 4.78a.75.75 0 101.06 1.06l5.25-5.25a.75.75 0 000-1.06L6.3 5.84z"/></svg>
+                                </div>
+                                <p class="text-sm">Book Trailer</p>
+                            </div>
+                        </div>
+                        <div class="bg-white border border-sage-100 rounded-lg p-5">
+                            <p class="font-medium text-ink text-sm mb-2">Get your free preview</p>
+                            <p class="text-xs text-ink/50 mb-3">First chapter + recovery worksheet</p>
+                            <div class="flex gap-2">
+                                <input type="email" placeholder="Email" class="flex-1 px-3 py-2 border border-sage-200 rounded text-sm">
+                                <button class="bg-clay-600 text-white px-4 py-2 rounded text-sm font-medium">Send</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews on Home -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-5 rounded-lg border border-sage-100 text-center">
+                        <div class="flex justify-center gap-1 text-clay-400 text-sm mb-2">★★★★★</div>
+                        <p class="text-sm text-ink/70 italic">"[Review quote]"</p>
+                        <p class="mt-2 text-xs font-medium text-ink">— [Name]</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg border border-sage-100 text-center">
+                        <div class="flex justify-center gap-1 text-clay-400 text-sm mb-2">★★★★★</div>
+                        <p class="text-sm text-ink/70 italic">"[Review quote]"</p>
+                        <p class="mt-2 text-xs font-medium text-ink">— [Name]</p>
+                    </div>
+                    <div class="bg-white p-5 rounded-lg border border-sage-100 text-center">
+                        <div class="flex justify-center gap-1 text-clay-400 text-sm mb-2">★★★★★</div>
+                        <p class="text-sm text-ink/70 italic">"[Review quote]"</p>
+                        <p class="mt-2 text-xs font-medium text-ink">— [Name]</p>
+                    </div>
+                </div>
+                <div class="mt-6 text-center">
+                    <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Read all reviews →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CYCLE OF BETRAYAL & RECOVERY -->
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">The Framework</p>
+                <h2 class="font-serif text-4xl text-ink">The Cycle of Betrayal & Recovery</h2>
+                <p class="mt-4 text-ink/60 max-w-2xl mx-auto">Like the seasons in a garden, recovery follows a natural cycle. Susan's framework helps you understand where you are—and what comes next.</p>
+                <div class="mt-12 relative inline-block">
+                    <div class="w-80 h-80 md:w-96 md:h-96 rounded-full border-4 border-sage-200 bg-white flex items-center justify-center relative">
+                        <div class="absolute inset-4 rounded-full border-2 border-dashed border-sage-100"></div>
+                        <div class="text-center z-10">
+                            <div class="font-serif text-2xl text-ink">The Cycle</div>
+                            <p class="text-sm text-ink/50 mt-1">Interactive diagram</p>
+                        </div>
+                        <div class="absolute top-4 left-1/2 -translate-x-1/2 bg-sage-100 px-3 py-1 rounded-full text-xs font-medium text-sage-800">Winter · Shock</div>
+                        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-clay-100 px-3 py-1 rounded-full text-xs font-medium text-clay-800">Summer · Growth</div>
+                        <div class="absolute left-4 top-1/2 -translate-y-1/2 bg-sage-100 px-3 py-1 rounded-full text-xs font-medium text-sage-800">Spring · Awakening</div>
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 bg-clay-100 px-3 py-1 rounded-full text-xs font-medium text-clay-800">Fall · Harvest</div>
+                    </div>
+                </div>
+                <div class="mt-8">
+                    <a href="#" class="inline-block border-2 border-sage-600 text-sage-700 px-6 py-3 rounded font-medium hover:bg-sage-50 transition">Explore the Cycle →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPEAKING PREVIEW -->
+        <section class="bg-sage-50 py-20 px-6">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Speaking</p>
+                    <h2 class="font-serif text-4xl text-ink">Bring Susan to Your Organization</h2>
+                    <p class="mt-4 text-ink/70 leading-relaxed">Susan speaks on betrayal recovery, resilience, and the psychology of trust. Her talks blend research, story, and practical tools audiences can use immediately.</p>
+                    <ul class="mt-6 space-y-3">
+                        <li class="flex items-start gap-3"><span class="text-clay-500 mt-1">✦</span><span class="text-ink/70">Keynotes & Conference Sessions</span></li>
+                        <li class="flex items-start gap-3"><span class="text-clay-500 mt-1">✦</span><span class="text-ink/70">Workshops & Retreats</span></li>
+                        <li class="flex items-start gap-3"><span class="text-clay-500 mt-1">✦</span><span class="text-ink/70">Podcast & Media Interviews</span></li>
+                    </ul>
+                    <button class="mt-8 bg-clay-600 text-white px-8 py-4 rounded font-medium hover:bg-clay-700 transition">Inquire About Speaking</button>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="aspect-square bg-sage-200 rounded-lg"></div>
+                    <div class="aspect-square bg-clay-200 rounded-lg mt-8"></div>
+                    <div class="aspect-square bg-clay-200 rounded-lg -mt-8"></div>
+                    <div class="aspect-square bg-sage-200 rounded-lg"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER BAND -->
+        <section class="py-16 px-6">
+            <div class="max-w-xl mx-auto text-center">
+                <h3 class="font-serif text-3xl text-ink">Stay Connected</h3>
+                <p class="mt-3 text-ink/60">Monthly essays on growth, seasons of change, and living forward.</p>
+                <div class="mt-6 flex gap-2 max-w-md mx-auto">
+                    <input type="email" placeholder="Your email address" class="flex-1 px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400">
+                    <button class="bg-sage-700 text-white px-6 py-3 rounded font-medium hover:bg-sage-800">Subscribe</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-ink text-white/80 py-12 px-6">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
+                <div>
+                    <span class="font-serif text-2xl text-white">Susan Schleppegrell</span>
+                    <p class="mt-2 text-sm text-white/50">Helping people grow through betrayal and into recovery.</p>
+                </div>
+                <div>
+                    <p class="font-medium text-white mb-3">Explore</p>
+                    <div class="space-y-2 text-sm">
+                        <p>About Susan</p><p>The Book</p><p>Speaking</p><p>Resources</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="font-medium text-white mb-3">Resources</p>
+                    <div class="space-y-2 text-sm">
+                        <p>Free Preview</p><p>Recovery Worksheet</p><p>Press Kit</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="font-medium text-white mb-3">Connect</p>
+                    <div class="flex gap-3">
+                        <div class="w-8 h-8 bg-white/10 rounded-full"></div>
+                        <div class="w-8 h-8 bg-white/10 rounded-full"></div>
+                        <div class="w-8 h-8 bg-white/10 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-6xl mx-auto mt-8 pt-8 border-t border-white/10 text-center text-xs text-white/40">
+                © 2026 Susan Schleppegrell. All rights reserved.
+            </div>
+        </footer>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 2: ABOUT SUSAN -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">3. About Susan</h2>
+    <p class="text-gray-500 mb-6">Bio, book overview, and philosophy (gardening thread).</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#" class="text-clay-600">About Susan</a>
+                    <a href="#">Schedule of Events</a>
+                    <a href="#">Resources</a>
+                    <a href="#">Speaker/Appearances</a>
+                    <a href="#">Press/Articles</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-12 mb-20">
+                    <div class="md:col-span-1">
+                        <div class="aspect-[3/4] bg-sage-100 rounded-lg sticky top-24 flex items-center justify-center">
+                            <span class="text-sage-400 text-sm">[Author Photo]</span>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 space-y-6">
+                        <div>
+                            <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Bio</p>
+                            <h1 class="font-serif text-5xl text-ink">Hi, I'm Susan.</h1>
+                        </div>
+                        <div class="space-y-4 text-ink/70 leading-relaxed">
+                            <p>[Bio paragraph 1: Background, credentials, what led Susan to this work.]</p>
+                            <p>[Bio paragraph 2: The personal story—how betrayal showed up, what was learned.]</p>
+                            <p>[Bio paragraph 3: The mission—helping others navigate their own cycles of betrayal and recovery.]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-20 py-12 border-t border-sage-100">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">The Book</p>
+                    <h2 class="font-serif text-3xl text-ink mb-4">[Book Title]</h2>
+                    <p class="text-ink/70 leading-relaxed max-w-3xl">[Brief book description within About page context. This section introduces the book and links to the full Book page for purchase details, trailer, and reviews.]</p>
+                    <a href="#" class="inline-block mt-4 text-clay-600 font-medium hover:text-clay-700">Learn more about the book →</a>
+                </div>
+
+                <div class="bg-sage-50 rounded-2xl p-10 md:p-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Philosophy</p>
+                    <h2 class="font-serif text-3xl text-ink mb-6">The Gardening Thread</h2>
+                    <blockquote class="font-serif text-2xl text-ink italic leading-relaxed mb-6">"Growth doesn't happen in a vacuum. It requires soil, seasons, patience, and care. The same is true for recovery. We don't rush a garden into bloom—and we can't rush healing either."</blockquote>
+                    <div class="space-y-4 text-ink/70 leading-relaxed max-w-3xl">
+                        <p>[Essay statement on themes of growth, seasons, care, support. Susan's deeper thinking about how gardening mirrors the recovery process.]</p>
+                        <p>[How these themes are woven into the Cycle of Betrayal and Recovery—winter as shock, spring as awakening, summer as growth, fall as harvest.]</p>
+                    </div>
+                    <div class="mt-8 grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-white rounded-lg border border-sage-100">
+                            <p class="font-medium text-ink">🌱 Growth</p>
+                            <p class="text-sm text-ink/60 mt-1">Healing is not linear. It unfolds over time.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-lg border border-sage-100">
+                            <p class="font-medium text-ink">🍂 Seasons</p>
+                            <p class="text-sm text-ink/60 mt-1">Each phase of recovery has its own purpose.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-lg border border-sage-100">
+                            <p class="font-medium text-ink">💧 Care</p>
+                            <p class="text-sm text-ink/60 mt-1">Self-compassion is the water that sustains us.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-lg border border-sage-100">
+                            <p class="font-medium text-ink">🌿 Support</p>
+                            <p class="text-sm text-ink/60 mt-1">No garden grows alone. Community matters.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-20">
+                    <h2 class="font-serif text-3xl text-ink mb-6">Susan's Approach</h2>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-5 bg-white border border-sage-100 rounded-lg">
+                            <p class="font-medium text-ink">Research-Based</p>
+                            <p class="text-sm text-ink/60 mt-1">Grounded in trauma psychology and attachment theory.</p>
+                        </div>
+                        <div class="p-5 bg-white border border-sage-100 rounded-lg">
+                            <p class="font-medium text-ink">Story-Driven</p>
+                            <p class="text-sm text-ink/60 mt-1">Real narratives that help people feel seen.</p>
+                        </div>
+                        <div class="p-5 bg-white border border-sage-100 rounded-lg">
+                            <p class="font-medium text-ink">Practical Tools</p>
+                            <p class="text-sm text-ink/60 mt-1">Frameworks audiences can apply immediately.</p>
+                        </div>
+                        <div class="p-5 bg-white border border-sage-100 rounded-lg">
+                            <p class="font-medium text-ink">Compassionate</p>
+                            <p class="text-sm text-ink/60 mt-1">Judgment-free space for honest conversation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 3: THE BOOK -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">4. The Book</h2>
+    <p class="text-gray-500 mb-6">Cover front & back, trailer, reviews, purchase links, free preview.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#">About Susan</a>
+                    <a href="#">Schedule of Events</a>
+                    <a href="#">Resources</a>
+                    <a href="#">Speaker/Appearances</a>
+                    <a href="#">Press/Articles</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+                    <div class="flex justify-center gap-6">
+                        <div class="w-48 aspect-[2/3] bg-clay-100 rounded-lg shadow-xl flex items-center justify-center">
+                            <span class="font-serif text-lg text-clay-400 text-center px-3">[Front<br>Cover]</span>
+                        </div>
+                        <div class="w-48 aspect-[2/3] bg-sage-100 rounded-lg shadow-lg flex items-center justify-center">
+                            <span class="font-serif text-lg text-sage-400 text-center px-3">[Back<br>Cover]</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Available [Date]</p>
+                        <h1 class="font-serif text-5xl text-ink">[Book Title]</h1>
+                        <p class="mt-2 text-xl text-ink/60 italic">Subtitle goes here</p>
+                        <p class="mt-6 text-ink/70 leading-relaxed">[Book description: what it covers, who it's for, and the transformation it offers.]</p>
+                        <div class="mt-8 flex flex-wrap gap-3">
+                            <button class="bg-ink text-white px-5 py-2.5 rounded font-medium text-sm">Amazon</button>
+                            <button class="bg-ink text-white px-5 py-2.5 rounded font-medium text-sm">Barnes & Noble</button>
+                            <button class="bg-ink text-white px-5 py-2.5 rounded font-medium text-sm">IndieBound</button>
+                            <button class="border-2 border-ink text-ink px-5 py-2.5 rounded font-medium text-sm">Audible</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-20">
+                    <h2 class="font-serif text-3xl text-ink mb-6 text-center">Watch the Trailer</h2>
+                    <div class="max-w-3xl mx-auto aspect-video bg-ink rounded-lg flex items-center justify-center">
+                        <div class="text-center text-white/60">
+                            <div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-3">
+                                <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 5.84a.75.75 0 00-1.06 1.06l4.78 4.78-4.78 4.78a.75.75 0 101.06 1.06l5.25-5.25a.75.75 0 000-1.06L6.3 5.84z"/></svg>
+                            </div>
+                            <p class="text-sm">Book Trailer (1–2 min)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-20">
+                    <h2 class="font-serif text-3xl text-ink mb-8 text-center">Early Praise</h2>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <div class="flex gap-1 text-clay-400 mb-3">★★★★★</div>
+                            <p class="text-ink/70 italic text-sm leading-relaxed">"[Review quote about the book's impact and insight.]"</p>
+                            <p class="mt-4 text-sm font-medium text-ink">— [Name], [Title]</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <div class="flex gap-1 text-clay-400 mb-3">★★★★★</div>
+                            <p class="text-ink/70 italic text-sm leading-relaxed">"[Review quote about the practical framework and compassion.]"</p>
+                            <p class="mt-4 text-sm font-medium text-ink">— [Name], [Title]</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <div class="flex gap-1 text-clay-400 mb-3">★★★★★</div>
+                            <p class="text-ink/70 italic text-sm leading-relaxed">"[Review quote about the gardening metaphor and accessibility.]"</p>
+                            <p class="mt-4 text-sm font-medium text-ink">— [Name], [Title]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-sage-50 rounded-2xl p-12 text-center">
+                    <h2 class="font-serif text-3xl text-ink">Get Your Free Preview</h2>
+                    <p class="mt-3 text-ink/60 max-w-lg mx-auto">Read the first chapter and receive the exclusive "Seasons of Recovery" worksheet—free.</p>
+                    <div class="mt-6 flex gap-2 max-w-md mx-auto">
+                        <input type="email" placeholder="Your email" class="flex-1 px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400">
+                        <button class="bg-clay-600 text-white px-6 py-3 rounded font-medium hover:bg-clay-700">Send Preview</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 4: SCHEDULE OF EVENTS -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">5. Schedule of Events</h2>
+    <p class="text-gray-500 mb-6">Upcoming speaking engagements, appearances, and events.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#">About Susan</a>
+                    <a href="#" class="text-clay-600">Schedule of Events</a>
+                    <a href="#">Resources</a>
+                    <a href="#">Speaker/Appearances</a>
+                    <a href="#">Press/Articles</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Events</p>
+                    <h1 class="font-serif text-5xl text-ink">Where to Find Susan</h1>
+                    <p class="mt-4 text-lg text-ink/60">Upcoming speaking engagements, book signings, and appearances.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg border border-sage-100 p-6 flex flex-col md:flex-row md:items-center gap-6">
+                        <div class="md:w-24 flex-shrink-0 text-center">
+                            <div class="text-3xl font-serif text-clay-600">15</div>
+                            <div class="text-sm text-ink/50 uppercase">May 2026</div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-serif text-xl text-ink">[Event Name]</h3>
+                            <p class="text-sm text-ink/60 mt-1">[Location] · [Type: Keynote / Workshop / Panel]</p>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description of the event and Susan's role.]</p>
+                        </div>
+                        <button class="border-2 border-sage-600 text-sage-700 px-5 py-2 rounded font-medium text-sm hover:bg-sage-50">Details</button>
+                    </div>
+
+                    <div class="bg-white rounded-lg border border-sage-100 p-6 flex flex-col md:flex-row md:items-center gap-6">
+                        <div class="md:w-24 flex-shrink-0 text-center">
+                            <div class="text-3xl font-serif text-clay-600">22</div>
+                            <div class="text-sm text-ink/50 uppercase">Jun 2026</div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-serif text-xl text-ink">[Event Name]</h3>
+                            <p class="text-sm text-ink/60 mt-1">[Location] · [Type]</p>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description.]</p>
+                        </div>
+                        <button class="border-2 border-sage-600 text-sage-700 px-5 py-2 rounded font-medium text-sm hover:bg-sage-50">Details</button>
+                    </div>
+
+                    <div class="bg-white rounded-lg border border-sage-100 p-6 flex flex-col md:flex-row md:items-center gap-6">
+                        <div class="md:w-24 flex-shrink-0 text-center">
+                            <div class="text-3xl font-serif text-clay-600">08</div>
+                            <div class="text-sm text-ink/50 uppercase">Jul 2026</div>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-serif text-xl text-ink">[Event Name]</h3>
+                            <p class="text-sm text-ink/60 mt-1">[Location] · [Type]</p>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description.]</p>
+                        </div>
+                        <button class="border-2 border-sage-600 text-sage-700 px-5 py-2 rounded font-medium text-sm hover:bg-sage-50">Details</button>
+                    </div>
+                </div>
+
+                <div class="mt-10 text-center">
+                    <p class="text-ink/50 text-sm">Interested in booking Susan for your event?</p>
+                    <button class="mt-3 bg-clay-600 text-white px-6 py-3 rounded font-medium hover:bg-clay-700">Book Susan to Speak</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 5: RESOURCES -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">6. Resources</h2>
+    <p class="text-gray-500 mb-6">Tools, worksheets, reading lists, and free preview.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#">About Susan</a>
+                    <a href="#">Schedule of Events</a>
+                    <a href="#" class="text-clay-600">Resources</a>
+                    <a href="#">Speaker/Appearances</a>
+                    <a href="#">Press/Articles</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Resources</p>
+                    <h1 class="font-serif text-5xl text-ink">Tools for Your Journey</h1>
+                    <p class="mt-4 text-lg text-ink/60">Free downloads, worksheets, and reading recommendations to support your recovery.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-lg border border-sage-100">
+                        <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center mb-4 text-sage-600 text-xl">📄</div>
+                        <h3 class="font-serif text-xl text-ink mb-2">Recovery Worksheet</h3>
+                        <p class="text-sm text-ink/60 mb-4">A guided worksheet to help you identify where you are in the Cycle of Betrayal & Recovery.</p>
+                        <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Download PDF →</a>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg border border-sage-100">
+                        <div class="w-12 h-12 bg-clay-100 rounded-lg flex items-center justify-center mb-4 text-clay-600 text-xl">📖</div>
+                        <h3 class="font-serif text-xl text-ink mb-2">Free Book Preview</h3>
+                        <p class="text-sm text-ink/60 mb-4">Read the first chapter of [Book Title] and get the "Seasons of Recovery" bonus worksheet.</p>
+                        <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Get Preview →</a>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg border border-sage-100">
+                        <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center mb-4 text-sage-600 text-xl">📚</div>
+                        <h3 class="font-serif text-xl text-ink mb-2">Reading List</h3>
+                        <p class="text-sm text-ink/60 mb-4">Susan's curated list of books on betrayal, trauma recovery, and personal growth.</p>
+                        <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">View List →</a>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg border border-sage-100">
+                        <div class="w-12 h-12 bg-clay-100 rounded-lg flex items-center justify-center mb-4 text-clay-600 text-xl">🎧</div>
+                        <h3 class="font-serif text-xl text-ink mb-2">Recommended Podcasts</h3>
+                        <p class="text-sm text-ink/60 mb-4">Podcasts Susan has appeared on or recommends for continued learning.</p>
+                        <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Listen →</a>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg border border-sage-100">
+                        <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center mb-4 text-sage-600 text-xl">🌿</div>
+                        <h3 class="font-serif text-xl text-ink mb-2">The Cycle Guide</h3>
+                        <p class="text-sm text-ink/60 mb-4">A deeper dive into the Cycle of Betrayal & Recovery framework with reflection prompts.</p>
+                        <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Download →</a>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg border border-sage-100">
+                        <div class="w-12 h-12 bg-clay-100 rounded-lg flex items-center justify-center mb-4 text-clay-600 text-xl">💬</div>
+                        <h3 class="font-serif text-xl text-ink mb-2">Discussion Guide</h3>
+                        <p class="text-sm text-ink/60 mb-4">Questions for book clubs, support groups, or teams exploring betrayal and recovery together.</p>
+                        <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Download →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 6: SPEAKER / APPEARANCES -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">7. Speaker / Appearances</h2>
+    <p class="text-gray-500 mb-6">Why hire Susan, topics, speaker kit downloads, past events, podcasts.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#">About Susan</a>
+                    <a href="#">Schedule of Events</a>
+                    <a href="#">Resources</a>
+                    <a href="#" class="text-clay-600">Speaker/Appearances</a>
+                    <a href="#">Press/Articles</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center max-w-3xl mx-auto mb-20">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Speaking</p>
+                    <h1 class="font-serif text-5xl text-ink">Inspiring audiences to grow through betrayal.</h1>
+                    <p class="mt-6 text-lg text-ink/60">Susan delivers keynotes, workshops, and podcast conversations that leave audiences with practical tools and renewed hope.</p>
+                    <button class="mt-8 bg-clay-600 text-white px-8 py-4 rounded font-medium hover:bg-clay-700 transition">Book Susan to Speak</button>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 mb-20">
+                    <div>
+                        <h2 class="font-serif text-3xl text-ink mb-6">Why Organizations Choose Susan</h2>
+                        <div class="space-y-6">
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center flex-shrink-0 text-sage-600 font-serif text-xl">1</div>
+                                <div>
+                                    <h4 class="font-medium text-ink">Relatable Expertise</h4>
+                                    <p class="text-sm text-ink/60 mt-1">Susan combines professional training with lived experience—audiences trust her immediately.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center flex-shrink-0 text-sage-600 font-serif text-xl">2</div>
+                                <div>
+                                    <h4 class="font-medium text-ink">Actionable Frameworks</h4>
+                                    <p class="text-sm text-ink/60 mt-1">The Cycle of Betrayal & Recovery gives audiences a clear map they can use right away.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 bg-sage-100 rounded-lg flex items-center justify-center flex-shrink-0 text-sage-600 font-serif text-xl">3</div>
+                                <div>
+                                    <h4 class="font-medium text-ink">Customized Content</h4>
+                                    <p class="text-sm text-ink/60 mt-1">Every talk is tailored to your audience—corporate, faith-based, therapeutic, or general.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-sage-50 rounded-lg p-8">
+                        <h3 class="font-serif text-2xl text-ink mb-4">Download Speaker Resources</h3>
+                        <p class="text-ink/60 text-sm mb-6">Everything you need to share with your planning committee.</p>
+                        <div class="space-y-3">
+                            <a href="#" class="flex items-center justify-between p-4 bg-white rounded-lg border border-sage-100 hover:border-sage-300 transition">
+                                <span class="text-sm font-medium text-ink">One-Sheet Overview</span><span class="text-sage-600 text-sm">PDF ↓</span>
+                            </a>
+                            <a href="#" class="flex items-center justify-between p-4 bg-white rounded-lg border border-sage-100 hover:border-sage-300 transition">
+                                <span class="text-sm font-medium text-ink">Headshots & Bio</span><span class="text-sage-600 text-sm">ZIP ↓</span>
+                            </a>
+                            <a href="#" class="flex items-center justify-between p-4 bg-white rounded-lg border border-sage-100 hover:border-sage-300 transition">
+                                <span class="text-sm font-medium text-ink">A/V Requirements</span><span class="text-sage-600 text-sm">PDF ↓</span>
+                            </a>
+                            <a href="#" class="flex items-center justify-between p-4 bg-white rounded-lg border border-sage-100 hover:border-sage-300 transition">
+                                <span class="text-sm font-medium text-ink">Sample Introduction</span><span class="text-sage-600 text-sm">PDF ↓</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-20">
+                    <h2 class="font-serif text-3xl text-ink mb-8">Speaking Topics</h2>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <h3 class="font-serif text-xl text-ink mb-2">The Cycle of Betrayal & Recovery</h3>
+                            <p class="text-sm text-ink/60">A 45–60 minute keynote introducing Susan's signature framework. Ideal for conferences, retreats, and corporate wellness events.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <h3 class="font-serif text-xl text-ink mb-2">Growing Through the Seasons</h3>
+                            <p class="text-sm text-ink/60">Using the gardening metaphor to explore patience, pruning, and blooming in recovery. Perfect for faith and wellness audiences.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <h3 class="font-serif text-xl text-ink mb-2">Trust After Betrayal</h3>
+                            <p class="text-sm text-ink/60">A workshop-style session on rebuilding trust—with others and with yourself. Includes interactive exercises and discussion.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg border border-sage-100">
+                            <h3 class="font-serif text-xl text-ink mb-2">Custom Talk</h3>
+                            <p class="text-sm text-ink/60">Susan can tailor content to your organization's specific needs, industry, or event theme.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-20">
+                    <h2 class="font-serif text-3xl text-ink mb-8">Recent Podcast Appearances</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-6 p-4 bg-white rounded-lg border border-sage-100">
+                            <div class="w-16 h-16 bg-sage-100 rounded-lg flex-shrink-0 flex items-center justify-center text-sage-400 text-xs">[Logo]</div>
+                            <div class="flex-1">
+                                <h4 class="font-medium text-ink">[Podcast Name]</h4>
+                                <p class="text-sm text-ink/60">Episode: [Title] · [Date]</p>
+                            </div>
+                            <button class="text-clay-600 font-medium text-sm hover:text-clay-700">Listen →</button>
+                        </div>
+                        <div class="flex items-center gap-6 p-4 bg-white rounded-lg border border-sage-100">
+                            <div class="w-16 h-16 bg-clay-100 rounded-lg flex-shrink-0 flex items-center justify-center text-clay-400 text-xs">[Logo]</div>
+                            <div class="flex-1">
+                                <h4 class="font-medium text-ink">[Podcast Name]</h4>
+                                <p class="text-sm text-ink/60">Episode: [Title] · [Date]</p>
+                            </div>
+                            <button class="text-clay-600 font-medium text-sm hover:text-clay-700">Listen →</button>
+                        </div>
+                        <div class="flex items-center gap-6 p-4 bg-white rounded-lg border border-sage-100">
+                            <div class="w-16 h-16 bg-sage-100 rounded-lg flex-shrink-0 flex items-center justify-center text-sage-400 text-xs">[Logo]</div>
+                            <div class="flex-1">
+                                <h4 class="font-medium text-ink">[Podcast Name]</h4>
+                                <p class="text-sm text-ink/60">Episode: [Title] · [Date]</p>
+                            </div>
+                            <button class="text-clay-600 font-medium text-sm hover:text-clay-700">Listen →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="font-serif text-3xl text-ink mb-8">Past Events</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="aspect-square bg-sage-100 rounded-lg flex items-center justify-center text-sage-400 text-xs">[Event Photo]</div>
+                        <div class="aspect-square bg-clay-100 rounded-lg flex items-center justify-center text-clay-400 text-xs">[Event Photo]</div>
+                        <div class="aspect-square bg-sage-100 rounded-lg flex items-center justify-center text-sage-400 text-xs">[Event Photo]</div>
+                        <div class="aspect-square bg-clay-100 rounded-lg flex items-center justify-center text-clay-400 text-xs">[Event Photo]</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 7: PRESS / ARTICLES -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">8. Press / Articles</h2>
+    <p class="text-gray-500 mb-6">Media coverage, press mentions, and monthly newsletter archive.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#">About Susan</a>
+                    <a href="#">Schedule of Events</a>
+                    <a href="#">Resources</a>
+                    <a href="#">Speaker/Appearances</a>
+                    <a href="#" class="text-clay-600">Press/Articles</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Press</p>
+                    <h1 class="font-serif text-5xl text-ink">In the News</h1>
+                    <p class="mt-4 text-lg text-ink/60">Media coverage, interviews, and Susan's monthly newsletter.</p>
+                </div>
+
+                <div class="mb-16">
+                    <h2 class="font-serif text-2xl text-ink mb-6">Media Coverage</h2>
+                    <div class="space-y-4">
+                        <div class="bg-white p-5 rounded-lg border border-sage-100 flex flex-col md:flex-row md:items-center gap-4">
+                            <div class="md:w-32 flex-shrink-0">
+                                <div class="h-10 bg-gray-100 rounded flex items-center justify-center text-xs text-gray-400">[Outlet Logo]</div>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-medium text-ink">[Article Title]</h4>
+                                <p class="text-sm text-ink/50">[Publication Name] · [Date]</p>
+                            </div>
+                            <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Read →</a>
+                        </div>
+                        <div class="bg-white p-5 rounded-lg border border-sage-100 flex flex-col md:flex-row md:items-center gap-4">
+                            <div class="md:w-32 flex-shrink-0">
+                                <div class="h-10 bg-gray-100 rounded flex items-center justify-center text-xs text-gray-400">[Outlet Logo]</div>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-medium text-ink">[Article Title]</h4>
+                                <p class="text-sm text-ink/50">[Publication Name] · [Date]</p>
+                            </div>
+                            <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Read →</a>
+                        </div>
+                        <div class="bg-white p-5 rounded-lg border border-sage-100 flex flex-col md:flex-row md:items-center gap-4">
+                            <div class="md:w-32 flex-shrink-0">
+                                <div class="h-10 bg-gray-100 rounded flex items-center justify-center text-xs text-gray-400">[Outlet Logo]</div>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-medium text-ink">[Article Title]</h4>
+                                <p class="text-sm text-ink/50">[Publication Name] · [Date]</p>
+                            </div>
+                            <a href="#" class="text-clay-600 font-medium text-sm hover:text-clay-700">Read →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-sage-50 rounded-xl p-8 mb-16 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h3 class="font-serif text-2xl text-ink">For Media Professionals</h3>
+                        <p class="text-ink/60 mt-1">Download Susan's press kit, bio, and high-resolution photos.</p>
+                    </div>
+                    <button class="bg-clay-600 text-white px-6 py-3 rounded font-medium hover:bg-clay-700 whitespace-nowrap">Download Press Kit</button>
+                </div>
+
+                <div>
+                    <h2 class="font-serif text-2xl text-ink mb-6">Monthly Newsletter Archive</h2>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-lg border border-sage-100">
+                            <p class="text-xs text-clay-600 font-medium uppercase tracking-wider">April 2026</p>
+                            <h4 class="font-medium text-ink mt-1">[Newsletter Title]</h4>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description of this month's essay topic.]</p>
+                            <a href="#" class="text-clay-600 text-sm font-medium mt-3 inline-block hover:text-clay-700">Read →</a>
+                        </div>
+                        <div class="bg-white p-5 rounded-lg border border-sage-100">
+                            <p class="text-xs text-clay-600 font-medium uppercase tracking-wider">March 2026</p>
+                            <h4 class="font-medium text-ink mt-1">[Newsletter Title]</h4>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description of this month's essay topic.]</p>
+                            <a href="#" class="text-clay-600 text-sm font-medium mt-3 inline-block hover:text-clay-700">Read →</a>
+                        </div>
+                        <div class="bg-white p-5 rounded-lg border border-sage-100">
+                            <p class="text-xs text-clay-600 font-medium uppercase tracking-wider">February 2026</p>
+                            <h4 class="font-medium text-ink mt-1">[Newsletter Title]</h4>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description of this month's essay topic.]</p>
+                            <a href="#" class="text-clay-600 text-sm font-medium mt-3 inline-block hover:text-clay-700">Read →</a>
+                        </div>
+                        <div class="bg-white p-5 rounded-lg border border-sage-100">
+                            <p class="text-xs text-clay-600 font-medium uppercase tracking-wider">January 2026</p>
+                            <h4 class="font-medium text-ink mt-1">[Newsletter Title]</h4>
+                            <p class="text-sm text-ink/50 mt-1">[Brief description of this month's essay topic.]</p>
+                            <a href="#" class="text-clay-600 text-sm font-medium mt-3 inline-block hover:text-clay-700">Read →</a>
+                        </div>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <button class="border-2 border-sage-600 text-sage-700 px-6 py-2 rounded font-medium text-sm hover:bg-sage-50">View All Newsletters</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="page-divider"></div>
+
+<!-- ============================================ -->
+<!-- PAGE 8: CONTACT -->
+<!-- ============================================ -->
+<section>
+    <h2 class="font-serif text-3xl text-ink mb-2">9. Contact / Book Susan</h2>
+    <p class="text-gray-500 mb-6">Form for speaking inquiries and general contact.</p>
+
+    <div class="mockup-frame bg-cream rounded-lg overflow-hidden">
+        <nav class="bg-cream/95 backdrop-blur border-b border-sage-100 px-6 py-4">
+            <div class="max-w-6xl mx-auto flex justify-between items-center">
+                <span class="font-serif text-2xl font-semibold text-ink">Susan Schleppegrell</span>
+                <div class="hidden lg:flex gap-6 text-sm font-medium text-ink/70">
+                    <a href="#">About Susan</a>
+                    <a href="#">Schedule of Events</a>
+                    <a href="#">Resources</a>
+                    <a href="#">Speaker/Appearances</a>
+                    <a href="#">Press/Articles</a>
+                    <a href="#" class="text-clay-600">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="py-20 px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <p class="text-clay-600 font-medium text-sm tracking-widest uppercase mb-3">Contact</p>
+                    <h1 class="font-serif text-5xl text-ink">Let's Connect</h1>
+                    <p class="mt-4 text-lg text-ink/60">Interested in booking Susan for your event, podcast, or media opportunity? Fill out the form below.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="md:col-span-1 space-y-8">
+                        <div>
+                            <h3 class="font-medium text-ink mb-2">Speaking Inquiries</h3>
+                            <p class="text-sm text-ink/60">For keynotes, workshops, and corporate events.</p>
+                            <p class="text-sm text-clay-600 mt-1">speaking@susanschleppegrell.com</p>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-ink mb-2">Media & Press</h3>
+                            <p class="text-sm text-ink/60">For interviews, articles, and review copies.</p>
+                            <p class="text-sm text-clay-600 mt-1">press@susanschleppegrell.com</p>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-ink mb-2">General</h3>
+                            <p class="text-sm text-ink/60">For all other questions and notes.</p>
+                            <p class="text-sm text-clay-600 mt-1">hello@susanschleppegrell.com</p>
+                        </div>
+                        <div class="pt-6 border-t border-sage-100">
+                            <p class="text-sm text-ink/40">Response time: 1–2 business days</p>
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-2 bg-white p-8 rounded-lg border border-sage-100">
+                        <form class="space-y-6">
+                            <div class="grid sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-ink mb-2">First Name</label>
+                                    <input type="text" class="w-full px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400" placeholder="Jane">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-ink mb-2">Last Name</label>
+                                    <input type="text" class="w-full px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400" placeholder="Doe">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-ink mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400" placeholder="jane@organization.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-ink mb-2">Organization (if applicable)</label>
+                                <input type="text" class="w-full px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400" placeholder="Company or Event Name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-ink mb-2">Inquiry Type</label>
+                                <select class="w-full px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400 bg-white">
+                                    <option>Speaking Engagement</option>
+                                    <option>Podcast Interview</option>
+                                    <option>Media / Press</option>
+                                    <option>General Question</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-ink mb-2">Tell us more</label>
+                                <textarea rows="5" class="w-full px-4 py-3 border border-sage-200 rounded focus:outline-none focus:border-sage-400" placeholder="Event date, audience size, topic interest, etc."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-clay-600 text-white py-4 rounded font-medium hover:bg-clay-700 transition">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- WIX IMPLEMENTATION NOTES -->
+<!-- ============================================ -->
+<section class="bg-white p-8 rounded-lg shadow-sm mt-12">
+    <h2 class="font-serif text-3xl text-ink mb-6">Wix Implementation Guide</h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+        <div>
+            <h3 class="font-semibold text-lg mb-3 text-ink">Site Structure (8 Pages)</h3>
+            <div class="space-y-2 text-sm text-ink/70">
+                <p><span class="font-medium text-ink">1. Home</span> — Single-scroll: Hero → Quote → About brief → Book (front+back+trailer+reviews) → Cycle Visual → Speaking preview → Newsletter → Footer</p>
+                <p><span class="font-medium text-ink">2. About Susan</span> — Bio + Book overview + Philosophy (gardening thread)</p>
+                <p><span class="font-medium text-ink">3. The Book</span> — Cover front & back, trailer, reviews, purchase links, free preview</p>
+                <p><span class="font-medium text-ink">4. Schedule of Events</span> — Upcoming events list with dates</p>
+                <p><span class="font-medium text-ink">5. Resources</span> — Downloads, worksheets, reading list, free preview</p>
+                <p><span class="font-medium text-ink">6. Speaker/Appearances</span> — Why hire, topics, speaker kit, podcasts, past events</p>
+                <p><span class="font-medium text-ink">7. Press/Articles</span> — Media coverage + monthly newsletter archive</p>
+                <p><span class="font-medium text-ink">8. Contact</span> — Form + direct emails</p>
+            </div>
+        </div>
+        <div>
+            <h3 class="font-semibold text-lg mb-3 text-ink">Wix Elements to Use</h3>
+            <div class="space-y-2 text-sm text-ink/70">
+                <p><span class="font-medium text-ink">Forms:</span> Wix Forms for Contact and Newsletter (connect to email marketing).</p>
+                <p><span class="font-medium text-ink">Video:</span> Wix Video Player for hero intro and book trailer (YouTube/Vimeo embed).</p>
+                <p><span class="font-medium text-ink">Popup:</span> Wix Lightbox for newsletter signup (trigger on scroll or time delay). <strong>Can be disabled if client prefers no popup.</strong></p>
+                <p><span class="font-medium text-ink">Gallery:</span> Wix Pro Gallery for speaking photos.</p>
+                <p><span class="font-medium text-ink">Menu:</span> Top ribbon nav + hamburger sidebar for mobile.</p>
+            </div>
+        </div>
+        <div>
+            <h3 class="font-semibold text-lg mb-3 text-ink">Mobile Optimization</h3>
+            <div class="space-y-2 text-sm text-ink/70">
+                <p>• Stack all 2-column layouts vertically on mobile</p>
+                <p>• Reduce headline sizes (5xl → 3xl)</p>
+                <p>• Ensure tap targets are 44px minimum</p>
+                <p>• Test form usability on small screens</p>
+                <p>• Use Wix Mobile Editor to adjust spacing</p>
+            </div>
+        </div>
+        <div>
+            <h3 class="font-semibold text-lg mb-3 text-ink">SEO & Launch Checklist</h3>
+            <div class="space-y-2 text-sm text-ink/70">
+                <p>• Set page titles and meta descriptions</p>
+                <p>• Connect custom domain</p>
+                <p>• Set up Google Analytics / Search Console</p>
+                <p>• Connect email capture to Mailchimp/ConvertKit</p>
+                <p>• Add alt text to all images</p>
+                <p>• Test all forms before launch</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+</body>
+</html>
